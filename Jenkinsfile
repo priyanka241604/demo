@@ -23,7 +23,7 @@ pipeline{
         stage('Run Application'){
             steps{
                 echo 'running java application'
-                bat 'java -cp .App'
+                bat 'java -cp . App'
             }
         }
     }
